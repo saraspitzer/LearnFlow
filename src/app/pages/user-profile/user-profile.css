@@ -1,0 +1,35 @@
+.profile-card {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.status {
+  margin: 20px 0;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.green {
+  background: #fb00ffa7;
+  color: white;
+}
+
+.red {
+  background: #6a016a;
+  color: white;
+}
+
+button {
+  background: #ff00d4;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+}

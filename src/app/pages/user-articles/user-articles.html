@@ -1,0 +1,28 @@
+<div class="articles-container">
+
+    <div class="completion-status" [class.done]="completed">
+
+        {{ completed ? 'כל המאמרים הושלמו' : 'יש מאמרים שלא נקראו' }}
+
+    </div>
+
+    <div class="article-card" *ngFor="let article of articles">
+
+        <h2>{{ article.title }}</h2>
+
+        <p>{{ article.content }}</p>
+
+        <div class="article-status">
+            {{ article.isRead ? 'נקרא' : 'לא נקרא' }}
+        </div>
+
+        <button (click)="toggleArticle(article.id)">
+            {{ article.isRead ? 'בטל סימון' : 'סמן כנקרא' }}
+        </button>
+      
+    </div>
+  <br><br>
+        <button [routerLink]="['/users', userId]">
+            חזרה לפרופיל
+        </button>
+</div>

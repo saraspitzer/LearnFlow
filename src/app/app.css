@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ce95c5;
+}
+
+.app-container {
+  padding: 30px;
+}
+
+.main-title {
+  text-align: center;
+  color: #1f111d;
+  margin-bottom: 40px;
+}
